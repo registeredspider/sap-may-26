@@ -1,0 +1,23 @@
+[project]
+name = "sap-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2.0",
+    "python-dateutil>=2.9.0",
+    "pydantic>=2.6.0",
+    "python-dotenv>=1.2.2",
+    "fastapi>=0.136.3",
+    "uvicorn>=0.48.0",
+    "openai>=2.38.0",
+    "tiktoken>=0.13.0",
+    "sentence-transformers>=5.5.1",
+    "faiss-cpu>=1.14.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pylint>=4.0.5,<5.0"
+]
